@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /d \"D:\\\\claude-project\\\\photo-gallery\\\\photogallery\")",
+      "Bash(dir /b /s src prisma)",
+      "Bash(findstr /v node_modules)",
+      "PowerShell(npm *)",
+      "Bash(npm install *)"
+    ]
+  }
+}
